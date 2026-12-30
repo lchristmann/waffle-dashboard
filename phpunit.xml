@@ -18,6 +18,8 @@
         </include>
     </source>
     <php>
+        <!-- Use <server> instead of <env>: compose.dev.yaml loads .env as real environment variables, which Laravel reads
+             from $_SERVER first. <env> doesn't change $_SERVER, so the tests would run against the dev database. -->
         <server name="APP_ENV" value="testing"/>
         <server name="APP_MAINTENANCE_DRIVER" value="file"/>
         <server name="BCRYPT_ROUNDS" value="4"/>
