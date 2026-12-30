@@ -5,11 +5,6 @@ use App\Models\User;
 use Filament\Http\Middleware\Authenticate;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/info', function () {
-    Log::info('Phpinfo page visited');
-    return phpinfo();
-});
-
 Route::get('/health', function () {
     $status = [];
 
